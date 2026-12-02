@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #f7f5f0;
+  --color-ink: #1a1a1a;
+  --color-muted: #5c5c5c;
+  --color-accent: #1f5c4a;
+  --color-accentSoft: #2a7a62;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-serif: var(--font-instrument), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.section-num {
+  font-variant-numeric: tabular-nums;
+}
